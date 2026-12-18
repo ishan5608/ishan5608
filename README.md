@@ -11,37 +11,37 @@
 <p align="center">
   <a href="https://www.kaggle.com/ishanahirwar"><img src="https://img.shields.io/badge/Kaggle-0d1117?style=for-the-badge&logo=kaggle&logoColor=22d3ee" /></a>
   <a href="https://www.linkedin.com/in/ishan-ahirwar-b13896433"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=8b5cf6" /></a>
-  <a href="https://codeforces.com/profile/_Mori_56"><img src="https://img.shields.io/badge/Codeforces-0d1117?style=for-the-badge&logo=codeforces&logoColor=22d3ee" /></a>
+  <a href="https://codeforces.com/profile/Mori__56"><img src="https://img.shields.io/badge/Codeforces-0d1117?style=for-the-badge&logo=codeforces&logoColor=22d3ee" /></a>
   <a href="mailto:ishan.ahirwar5608@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=8b5cf6" /></a>
 </p>
 
 ---
 
-### 🧑‍💻 About me
+###  About me
 
-- 🎓 First-year student at **NIT Karnataka (NITK)**, Mangalore
-- 🧠 Into **machine learning & deep learning**: Kaggle competitions, CNNs built from scratch
-- 🤖 Exploring **LLMs and AI agents**, working through AI engineering from scratch
-- 🏆 Love **hackathons**: Global AI Hackathon, Tech4Bharat (GAVS), Build for Billions
-- ⚔️ Practising **competitive programming** on Codeforces in C++
-- 🌱 Goal right now: get into the Intelligence SIG and build more with AI
+-  First-year student at **NIT Karnataka (NITK)**, Mangalore
+-  Into **machine learning & deep learning**: Kaggle competitions, CNNs built from scratch
+-  Exploring **LLMs and AI agents**, working through AI engineering from scratch
+-  Love **hackathons**: Global AI Hackathon, Tech4Bharat (GAVS), Build for Billions
+-  Practising **competitive programming** on Codeforces in C++
+-  Goal right now: get into the Intelligence SIG and build more with AI
 
 ---
 
-### 🚀 Featured projects
+###  Featured projects
 
 | Project | What it does | Stack |
 |---|---|---|
-| 🔍 [**StaleGuard**](https://github.com/ishan5608/staleguard) | Detects and fixes outdated claims in LLM answers | Python · Tavily · Bifrost |
-| ♻️ [**EcoSort**](https://github.com/ishan5608/ecosort) | Compact CNN (~94K params) that classifies waste images, exported to ONNX | Python · PyTorch · ONNX |
-| 🧾 [**Billbo**](https://github.com/ishan5608/Billbo) | WhatsApp AI agents that prepare GST paperwork for micro businesses | Python · Agentic AI |
-| 🌾 [**Krishi-Dhrishti**](https://github.com/ishan5608/Krishi-Dhrishti) | Rice leaf disease detection web app | Keras · Flask |
-| 📚 [**CourseForge**](https://github.com/ishan5608/Course_Forge) | AI study companion: quizzes, study folders, prof Q&A | Python · LLMs |
-| ⚡ [**Electricity Prediction**](https://github.com/ishan5608/AIDS_miniproject) | Electricity consumption analysis and forecasting | Jupyter · scikit-learn |
+|  [**StaleGuard**](https://github.com/ishan5608/staleguard) | Detects and fixes outdated claims in LLM answers | Python · Tavily · Bifrost |
+|  [**EcoSort**](https://github.com/ishan5608/ecosort) | Compact CNN (~94K params) that classifies waste images, exported to ONNX | Python · PyTorch · ONNX |
+|  [**Billbo**](https://github.com/ishan5608/Billbo) | WhatsApp AI agents that prepare GST paperwork for micro businesses | Python · Agentic AI |
+|  [**Krishi-Dhrishti**](https://github.com/ishan5608/Krishi-Dhrishti) | Rice leaf disease detection web app | Keras · Flask |
+|  [**CourseForge**](https://github.com/ishan5608/Course_Forge) | AI study companion: quizzes, study folders, prof Q&A | Python · LLMs |
+|  [**Electricity Prediction**](https://github.com/ishan5608/AIDS_miniproject) | Electricity consumption analysis and forecasting | Jupyter · scikit-learn |
 
 ---
 
-### 🛠️ Tech I use
+###  Tech I use
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,cpp,pytorch,tensorflow,sklearn,flask,html,css,js,git,github,linux,vscode&perline=7" />
@@ -49,7 +49,7 @@
 
 ---
 
-### 📊 GitHub stats
+###  GitHub stats
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=ishan5608&show_icons=true&hide_border=true&count_private=true&bg_color=0d1117&title_color=22d3ee&icon_color=8b5cf6&text_color=c9ccd6&ring_color=8b5cf6" />
