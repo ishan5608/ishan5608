@@ -24,7 +24,6 @@
 -  Exploring **LLMs and AI agents**, working through AI engineering from scratch
 -  Love **hackathons**: Global AI Hackathon, Tech4Bharat (GAVS), Build for Billions
 -  Practising **competitive programming** on Codeforces in C++
--  Goal right now: get into the Intelligence SIG and build more with AI
 
 ---
 
