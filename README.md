@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <sub>Every star is a pull request my agents merged on the night of 21 December, left to right by the minute it landed.<br>The eight crosses are the ones they gave up on. Everything in the water is a project. The lobster is me.</sub>
+  <sub>Every star is a pull request my agents merged on the night of 21 December, left to right by the minute it landed.<br>The eight crosses are the ones they gave up on. Everything in the water is a project.</sub>
 </p>
 
 ## Hi, I'm Ishan
