@@ -1,62 +1,107 @@
 <p align="center">
-  <img src="assets/abyss-banner.svg" alt="Animated pixel-art banner: a baby pixel lobster evolves into its armored lv.MAX form" width="100%" />
+  <a href="https://ishan5608.github.io/night-crew/"><img src="assets/night-sea.svg" width="100%" alt="Animated pixel art of the sea off NITK at night. MORI56 stands on the horizon beside the red and white Surathkal lighthouse, under a sky where every star is a merged pull request. Below the surface, a small lobster evolves into an armoured one, surrounded by the creatures that stand for each project."></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/ishan5608">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=22D3EE&center=true&vCenter=true&width=600&lines=Training+CNNs+from+scratch+%F0%9F%A7%A0;Building+LLM+agents+%F0%9F%A4%96;Grinding+Codeforces+in+C%2B%2B+%E2%9A%94%EF%B8%8F;Shipping+hackathon+projects+%F0%9F%9A%80" alt="Typing SVG" />
-  </a>
+  <sub>Every star is a pull request my agents merged on the night of 21 December, left to right by the minute it landed.<br>The eight crosses are the ones they gave up on. Everything in the water is a project. The lobster is me.</sub>
 </p>
 
-<p align="center">
-  <a href="https://www.kaggle.com/ishanahirwar"><img src="https://img.shields.io/badge/Kaggle-0d1117?style=for-the-badge&logo=kaggle&logoColor=22d3ee" /></a>
-  <a href="https://www.linkedin.com/in/ishan-ahirwar-b13896433"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=8b5cf6" /></a>
-  <a href="https://codeforces.com/profile/Mori__56"><img src="https://img.shields.io/badge/Codeforces-0d1117?style=for-the-badge&logo=codeforces&logoColor=22d3ee" /></a>
-  <a href="mailto:ishan.ahirwar5608@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=8b5cf6" /></a>
+## Hi, I'm Ishan
+
+I'm a first-year AI student at **NIT Karnataka, Surathkal**. I build AI agents for the work nobody wants to do by hand: fixing code-quality findings overnight, preparing GST paperwork, checking whether an answer is still true.
+
+I also train small neural networks from scratch, enter Kaggle competitions and practise competitive programming in C++. On the side I'm working through [AI Engineering from Scratch](https://github.com/ishan5608/ai-engineering-from-scratch). Most of what's here started at a hackathon: four since September.
+
+<p>
+  <a href="https://www.kaggle.com/ishanahirwar"><img width="66" alt="Kaggle" src="https://img.shields.io/badge/Kaggle-1a5a84?style=flat-square"></a>
+  <a href="https://www.linkedin.com/in/ishan-ahirwar-b13896433"><img width="80" alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-164b75?style=flat-square"></a>
+  <a href="https://codeforces.com/profile/Mori__56"><img width="99" alt="Codeforces" src="https://img.shields.io/badge/Codeforces-5b3fb0?style=flat-square"></a>
+  <a href="mailto:ishan.ahirwar5608@gmail.com"><img width="57" alt="Email" src="https://img.shields.io/badge/Email-6739cf?style=flat-square"></a>
 </p>
 
----
+## What lives down here
 
-###  About me
+<p>
+  <a href="https://github.com/ishan5608/night-crew"><img align="left" width="120" src="assets/night-crew.svg" alt="Pixel lanternfish"></a>
+  <b><a href="https://github.com/ishan5608/night-crew">Night Crew</a></b> <i>Lanternfish, night shift only.</i><br>
+  Five AI agents that fix SonarQube findings while you sleep, one small pull request at a time. In one unattended night on a real Python library they merged <b>44 pull requests</b> and took open issues from <b>260 to 187</b>. <a href="https://ishan5608.github.io/night-crew/">Walk through the night</a> or <a href="https://youtu.be/CKRPV4Kg9EE">watch the demo</a>.<br>
+  <sub>Night Shift hackathon, December 2026. TypeScript, SonarQube, Omega, Gemini.</sub>
+</p>
+<br clear="left">
 
--  First-year student at **NIT Karnataka (NITK)**, Mangalore
--  Into **machine learning & deep learning**: Kaggle competitions, CNNs built from scratch
--  Exploring **LLMs and AI agents**, working through AI engineering from scratch
--  Love **hackathons**: Global AI Hackathon, Tech4Bharat (GAVS), Build for Billions
--  Practising **competitive programming** on Codeforces in C++
+<p>
+  <a href="https://github.com/ishan5608/Billbo"><img align="left" width="120" src="assets/billbo.svg" alt="Pixel octopus holding two bills"></a>
+  <b><a href="https://github.com/ishan5608/Billbo">Billbo</a></b> <i>Octopus, good with paperwork.</i><br>
+  Six chat agents that turn bill photos, PDFs and voice notes into a small shop's GST paperwork. They prepare it and never file it. Works on Telegram, in English, Hindi, Kannada and Hinglish. <a href="https://youtu.be/nUJALt5pQAU">Watch the demo</a>.<br>
+  <sub>Tech4Bharat, December 2026, team of three. Python, SQLite, Lyzr, Claude.</sub>
+</p>
+<br clear="left">
 
----
+<p>
+  <a href="https://github.com/ishan5608/staleguard"><img align="left" width="120" src="assets/staleguard.svg" alt="Pixel pufferfish"></a>
+  <b><a href="https://github.com/ishan5608/staleguard">StaleGuard</a></b> <i>Pufferfish, puffs up at old facts.</i><br>
+  Takes an LLM's answer, checks every claim that can expire against the live web, and returns a freshness score, the sources and a corrected answer. Also runs as an OpenAI-compatible endpoint.<br>
+  <sub>Global AI Hackathon, November 2026. Python, FastAPI, Tavily, Bifrost.</sub>
+</p>
+<br clear="left">
 
-###  Featured projects
+<p>
+  <a href="https://github.com/ishan5608/ecosort"><img align="left" width="120" src="assets/ecosort.svg" alt="Pixel hermit crab living in a tin can"></a>
+  <b><a href="https://github.com/ishan5608/ecosort">EcoSort</a></b> <i>Hermit crab, lives in the recycling.</i><br>
+  A waste classifier that had to stay under 350,000 parameters and 1.5 MB. Mine uses <b>94,470</b> and <b>0.38 MB</b>, and takes 0.56 ms per image on a laptop CPU.<br>
+  <sub>October 2026. PyTorch, ONNX.</sub>
+</p>
+<br clear="left">
 
-| Project | What it does | Stack |
-|---|---|---|
-|  [**StaleGuard**](https://github.com/ishan5608/staleguard) | Detects and fixes outdated claims in LLM answers | Python · Tavily · Bifrost |
-|  [**EcoSort**](https://github.com/ishan5608/ecosort) | Compact CNN (~94K params) that classifies waste images, exported to ONNX | Python · PyTorch · ONNX |
-|  [**Billbo**](https://github.com/ishan5608/Billbo) | WhatsApp AI agents that prepare GST paperwork for micro businesses | Python · Agentic AI |
-|  [**Krishi-Dhrishti**](https://github.com/ishan5608/Krishi-Dhrishti) | Rice leaf disease detection web app | Keras · Flask |
-|  [**CourseForge**](https://github.com/ishan5608/Course_Forge) | AI study companion: quizzes, study folders, prof Q&A | Python · LLMs |
-|  [**Electricity Prediction**](https://github.com/ishan5608/AIDS_miniproject) | Electricity consumption analysis and forecasting | Jupyter · scikit-learn |
+<p>
+  <a href="https://github.com/ishan5608/AIDS_miniproject"><img align="left" width="120" src="assets/electricity.svg" alt="Pixel electric eel"></a>
+  <b><a href="https://github.com/ishan5608/AIDS_miniproject">Electricity forecasting</a></b> <i>Electric eel, no further questions.</i><br>
+  Predicts power demand from 393,440 five-minute readings and the weather. Half an hour ahead, its error is <b>26% lower</b> than assuming nothing changes.<br>
+  <sub>Course project, November 2026, team of six. Python, scikit-learn, Jupyter.</sub>
+</p>
+<br clear="left">
 
----
+<p>
+  <a href="https://github.com/ishan5608/Course_Forge"><img align="left" width="120" src="assets/courseforge.svg" alt="Pixel school of fish led by one in a graduation cap"></a>
+  <b><a href="https://github.com/ishan5608/Course_Forge">CourseForge</a></b> <i>Fish. A school, of course.</i><br>
+  Early prototype of a study companion. One agent turns a syllabus into a course plan, another writes the practice quizzes.<br>
+  <sub>Build for Billions, September 2026, team of three. Python, FastAPI, Claude.</sub>
+</p>
+<br clear="left">
 
-###  Tech I use
+<p>
+  <a href="https://github.com/ishan5608/Krishi-Dhrishti"><img align="left" width="120" src="assets/krishi-dhrishti.svg" alt="Pixel leaf sheep, a sea slug that looks like a leafy plant"></a>
+  <b><a href="https://github.com/ishan5608/Krishi-Dhrishti">Krishi-Dhrishti</a></b> <i>Leaf sheep, a slug dressed as a plant.</i><br>
+  Upload a photo of a rice leaf and it says which of 13 diseases it looks like, or that the plant is healthy.<br>
+  <sub>August 2026. Keras, Flask.</sub>
+</p>
+<br clear="left">
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,cpp,pytorch,tensorflow,sklearn,flask,html,css,js,git,github,linux,vscode&perline=7" />
+
+## What broke, and what I changed
+
+- **All 765 tests passed, and two merged fixes still broke the library.** They had renamed a public parameter. The coding agent had warned about it in its notes, but no other agent read them. Night Crew now compares the public API before and after every fix.
+- **My reviewer agent was too strict.** Eight of the ten fixes it had turned down were correct. It now reads the original finding and the coder's notes, and went from 46 to 70 right answers out of 87.
+- **My first CNN scored 97.9% for me and 25.8% in the official checker.** I had trained EcoSort without the checker's normalization. Same model, different inputs.
+
+## What I work with
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python,cpp,ts,js,nodejs,pytorch,tensorflow,sklearn,fastapi,flask,sqlite,docker,githubactions,git,linux,vscode&perline=8&theme=light">
+  <img alt="Python, C++, TypeScript, JavaScript, Node.js, PyTorch, TensorFlow, scikit-learn, FastAPI, Flask, SQLite, Docker, GitHub Actions, Git, Linux, VS Code" src="https://skillicons.dev/icons?i=python,cpp,ts,js,nodejs,pytorch,tensorflow,sklearn,fastapi,flask,sqlite,docker,githubactions,git,linux,vscode&perline=8&theme=dark">
+</picture>
+
+## Lately on GitHub
+
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=ishan5608&hide_border=true&background=ffffff&ring=6739cf&fire=0e7490&currStreakLabel=0e7490&sideLabels=1f2328&dates=59636e&currStreakNum=1f2328&sideNums=1f2328&stroke=d1d9e0">
+    <img alt="Contribution streak" src="https://streak-stats.demolab.com?user=ishan5608&hide_border=true&background=0d1117&ring=8b5cf6&fire=22d3ee&currStreakLabel=22d3ee&sideLabels=c9d1d9&dates=8b949e&currStreakNum=ffffff&sideNums=ffffff&stroke=30363d">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=ishan5608&layout=compact&hide=jupyter%20notebook,html,css,batchfile&hide_border=true&bg_color=ffffff&title_color=0e7490&text_color=1f2328">
+    <img alt="Most used languages, notebooks left out" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ishan5608&layout=compact&hide=jupyter%20notebook,html,css,batchfile&hide_border=true&bg_color=0d1117&title_color=22d3ee&text_color=c9d1d9">
+  </picture>
 </p>
 
----
-
-###  GitHub stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ishan5608&show_icons=true&hide_border=true&count_private=true&bg_color=0d1117&title_color=22d3ee&icon_color=8b5cf6&text_color=c9ccd6&ring_color=8b5cf6" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ishan5608&layout=compact&hide_border=true&bg_color=0d1117&title_color=22d3ee&text_color=c9ccd6" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=ishan5608&hide_border=true&background=0d1117&ring=8b5cf6&fire=22d3ee&currStreakLabel=22d3ee&sideLabels=c9ccd6&dates=8d91a3&currStreakNum=ffffff&sideNums=ffffff&stroke=8b5cf6" />
-</p>
-
-<p align="center"><i>"Learn it. Build it. Ship it."</i> ✨</p>
+<p align="center"><i>Learn it. Build it. Ship it.</i></p>
