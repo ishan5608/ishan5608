@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <sub>Every star is a pull request my agents merged on the night of 21 December, left to right by the minute it landed.<br>The eight crosses are the ones they gave up on. Everything in the water is a project.</sub>
+  <sub>Every star is a pull request my agents merged on the night of 21 December, left to right by the minute it landed.<br>The eight crosses are the ones they gave up on. Everything in the water is a project. The lobster is me.</sub>
 </p>
 
 ## Hi, I'm Ishan
@@ -13,10 +13,10 @@ I'm a first-year AI student at **NIT Karnataka, Surathkal**. I build AI agents f
 I also train small neural networks from scratch, enter Kaggle competitions and practise competitive programming in C++. On the side I'm working through [AI Engineering from Scratch](https://github.com/ishan5608/ai-engineering-from-scratch). Most of what's here started at a hackathon: four since September.
 
 <p>
-  <a href="https://www.kaggle.com/ishanahirwar"><img height="28" alt="Kaggle" src="https://img.shields.io/badge/Kaggle-1a5a84?style=flat-square"></a>
-  <a href="https://www.linkedin.com/in/ishan-ahirwar-b13896433"><img height="28" alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-164b75?style=flat-square"></a>
-  <a href="https://codeforces.com/profile/Mori__56"><img height="28" alt="Codeforces" src="https://img.shields.io/badge/Codeforces-5b3fb0?style=flat-square"></a>
-  <a href="mailto:ishan.ahirwar5608@gmail.com"><img height="28" alt="Email" src="https://img.shields.io/badge/Email-6739cf?style=flat-square"></a>
+  <a href="https://www.kaggle.com/ishanahirwar"><img width="66" alt="Kaggle" src="https://img.shields.io/badge/Kaggle-1a5a84?style=flat-square"></a>
+  <a href="https://www.linkedin.com/in/ishan-ahirwar-b13896433"><img width="80" alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-164b75?style=flat-square"></a>
+  <a href="https://codeforces.com/profile/Mori__56"><img width="99" alt="Codeforces" src="https://img.shields.io/badge/Codeforces-5b3fb0?style=flat-square"></a>
+  <a href="mailto:ishan.ahirwar5608@gmail.com"><img width="57" alt="Email" src="https://img.shields.io/badge/Email-6739cf?style=flat-square"></a>
 </p>
 
 ## What lives down here
