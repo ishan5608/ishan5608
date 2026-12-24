@@ -1,9 +1,9 @@
 <p align="center">
-  <a href="https://ishan5608.github.io/night-crew/"><img src="assets/night-sea.svg" width="100%" alt="Animated pixel art of the sea off NITK at night. MORI56 stands on the horizon beside the red and white Surathkal lighthouse, under a sky where every star is a merged pull request. Below the surface, a small lobster evolves into an armoured one, surrounded by the creatures that stand for each project."></a>
+  <a href="https://ishan5608.github.io/night-crew/"><img src="assets/night-sea.svg" width="100%" alt="Animated pixel art of the sea off NITK at night. Five owls perch on the name MORI56, beside the red and white Surathkal lighthouse, and watch a sky where every star is a merged pull request. Two ravens fly past the moon. Below the surface, a small lobster evolves into an armoured one, surrounded by the creatures that stand for the other projects."></a>
 </p>
 
 <p align="center">
-  <sub>Every star is a pull request my agents merged on the night of 21 December, left to right by the minute it landed.<br>The eight crosses are the ones they gave up on. Everything in the water is a project.</sub>
+  <sub>The owls are my agents. Every star is a pull request they merged on the night of 21 December, left to right by the minute it landed.<br>The eight crosses are the ones they gave up on. Everything in the water is a project.</sub>
 </p>
 
 ## Hi, I'm Ishan
@@ -22,8 +22,8 @@ I also train small neural networks from scratch, enter Kaggle competitions and p
 ## What lives down here
 
 <p>
-  <a href="https://github.com/ishan5608/night-crew"><img align="left" width="120" src="assets/night-crew.svg" alt="Pixel lanternfish"></a>
-  <b><a href="https://github.com/ishan5608/night-crew">Night Crew</a></b> <i>Lanternfish, night shift only.</i><br>
+  <a href="https://github.com/ishan5608/night-crew"><img align="left" width="120" src="assets/night-crew.svg" alt="Five pixel owls on a branch"></a>
+  <b><a href="https://github.com/ishan5608/night-crew">Night Crew</a></b> <i>School of owls, night shift only.</i><br>
   Five AI agents that fix SonarQube findings while you sleep, one small pull request at a time. In one unattended night on a real Python library they merged <b>44 pull requests</b> and took open issues from <b>260 to 187</b>. <a href="https://ishan5608.github.io/night-crew/">Walk through the night</a> or <a href="https://youtu.be/CKRPV4Kg9EE">watch the demo</a>.<br>
   <sub>Night Shift hackathon, December 2026. TypeScript, SonarQube, Omega, Gemini.</sub>
 </p>
