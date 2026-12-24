@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://ishan5608.github.io/night-crew/"><img src="assets/night-sea.svg" width="100%" alt="Animated pixel art of the sea off NITK at night. Five owls perch on the name MORI56, beside the red and white Surathkal lighthouse, and watch a sky where every star is a merged pull request. Two ravens fly past the moon. Below the surface, a small lobster evolves into an armoured one, surrounded by the creatures that stand for the other projects."></a>
+  <a href="https://ishan5608.github.io/night-crew/"><img src="assets/night-sea.svg" width="100%" alt="Animated pixel art of the sea off NITK at night. Five owls sit on the name MORI56, beside the red and white Surathkal lighthouse, and pass a red bug along until it becomes a star, under a sky where every star is a merged pull request. Two ravens fly around them. Below the surface, a small lobster evolves into an armoured one, surrounded by the creatures that stand for the other projects."></a>
 </p>
 
 <p align="center">
