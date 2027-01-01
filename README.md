@@ -46,8 +46,8 @@ I also train small neural networks from scratch, enter Kaggle competitions and p
 <br clear="left">
 
 <p>
-  <a href="https://github.com/ishan5608/liquid-glass-ui"><img align="left" width="120" src="assets/liquid-glass-ui.svg" alt="Pixel comb jelly made of glass, with bands of coloured light"></a>
-  <b><a href="https://github.com/ishan5608/liquid-glass-ui">Liquid Glass UI</a></b> <i>Comb jelly, mostly see-through.</i><br>
+  <a href="https://github.com/ishan5608/liquid-glass-ui"><img align="left" width="120" src="assets/liquid-glass-ui.svg" alt="Pixel sea turtle with a glass dome for a shell and a tiny world inside"></a>
+  <b><a href="https://github.com/ishan5608/liquid-glass-ui">Liquid Glass UI</a></b> <i>World turtle, carries 21 of them.</i><br>
   A skill that lets coding agents such as Claude Code and Codex build web pages with liquid glass controls. The glass is computed: it bends what lies behind it and gives way under a finger. It comes in <b>21 themes</b>, each light and dark.<br>
   <sub>January 2027, open source. JavaScript, CSS, WebGL.</sub>
 </p>
