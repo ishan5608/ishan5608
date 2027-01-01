@@ -1,16 +1,16 @@
 <p align="center">
-  <a href="https://ishan5608.github.io/night-crew/"><img src="assets/night-sea.svg" width="100%" alt="Animated pixel art of the sea off NITK at night. Five owls sit on the name MORI56, beside the red and white Surathkal lighthouse, and pass a red bug along until it becomes a star, under a sky where every star is a merged pull request. Two ravens fly around them. Below the surface, a small lobster evolves into an armoured one, surrounded by the creatures that stand for the other projects."></a>
+  <a href="https://ishan5608.github.io/night-crew/"><img src="assets/night-sea.svg" width="100%" alt="Animated pixel art of the sea off NITK at night. Five owls sit on the name MORI56, beside the red and white Surathkal lighthouse, and pass a red bug along until it becomes a star, under a sky where every star is a merged pull request. Two ravens check the stars and turn two of them orange. Below the surface, a small lobster evolves into an armoured one, surrounded by the creatures that stand for the other projects."></a>
 </p>
 
 <p align="center">
-  <sub>The owls are my agents. Every star is a pull request they merged on the night of 21 December, left to right by the minute it landed.<br>The eight crosses are the ones they gave up on. Everything in the water is a project.</sub>
+  <sub>The owls are my agents. Every star is a pull request they merged on the night of 21 December, left to right by the minute it landed.<br>The eight crosses are the ones they gave up on. The two stars that the ravens turn orange broke something. Everything in the water is a project.</sub>
 </p>
 
 ## Hi, I'm Ishan
 
-I'm a first-year AI student at **NIT Karnataka, Surathkal**. I build AI agents for the work nobody wants to do by hand: fixing code-quality findings overnight, preparing GST paperwork, checking whether an answer is still true.
+I'm a first-year AI student at **NIT Karnataka, Surathkal**. I build AI agents for the work nobody wants to do by hand: fixing code-quality findings overnight, testing whether a pull request does what it says, preparing GST paperwork, checking whether an answer is still true.
 
-I also train small neural networks from scratch, enter Kaggle competitions and practise competitive programming in C++. On the side I'm working through [AI Engineering from Scratch](https://github.com/ishan5608/ai-engineering-from-scratch). Most of what's here started at a hackathon: four since September.
+I also train small neural networks from scratch, enter Kaggle competitions and practise competitive programming in C++. On the side I'm working through [AI Engineering from Scratch](https://github.com/ishan5608/ai-engineering-from-scratch). Most of what's here started at a hackathon: five since September.
 
 <p>
   <a href="https://www.kaggle.com/ishanahirwar"><img width="66" alt="Kaggle" src="https://img.shields.io/badge/Kaggle-1a5a84?style=flat-square"></a>
@@ -19,12 +19,20 @@ I also train small neural networks from scratch, enter Kaggle competitions and p
   <a href="mailto:ishan.ahirwar5608@gmail.com"><img width="57" alt="Email" src="https://img.shields.io/badge/Email-6739cf?style=flat-square"></a>
 </p>
 
-## What lives down here
+## What lives here
+
+<p>
+  <a href="https://github.com/ishan5608/two-ravens"><img align="left" width="120" src="assets/two-ravens.svg" alt="Two pixel ravens facing each other in front of the moon"></a>
+  <b><a href="https://github.com/ishan5608/two-ravens">Two Ravens</a></b> <i>Ravens, only report what they saw.</i><br>
+  Does a pull request do what it says, and nothing else? It runs the old and the new Python code on hundreds of inputs and shows what changed. On the 24 real pull requests I tuned it on, its latest run got <b>17</b> right and a plain AI reviewer got <b>11</b>. <a href="https://github.com/ishan5608/two-ravens/blob/759c688aeff730ab07b7ecf4452b759144b9f7b5/README.md#results">See how I tested it</a>.<br>
+  <sub>Future AGI Hacks, started December 2026. TypeScript, Python, Docker, Omega, Gemini.</sub>
+</p>
+<br clear="left">
 
 <p>
   <a href="https://github.com/ishan5608/night-crew"><img align="left" width="120" src="assets/night-crew.svg" alt="Five pixel owls on a branch"></a>
   <b><a href="https://github.com/ishan5608/night-crew">Night Crew</a></b> <i>School of owls, night shift only.</i><br>
-  Five AI agents that fix SonarQube findings while you sleep, one small pull request at a time. In one unattended night on a real Python library they merged <b>44 pull requests</b> and took open issues from <b>260 to 187</b>. <a href="https://ishan5608.github.io/night-crew/">Walk through the night</a> or <a href="https://youtu.be/CKRPV4Kg9EE">watch the demo</a>.<br>
+  Five AI agents that fix SonarQube findings while you sleep, one small pull request at a time. In one unattended night on a real Python library they merged <b>44 pull requests</b> and took open issues from <b>260 to 187</b>. They have since merged 97 more in my own Billbo and StaleGuard. <a href="https://ishan5608.github.io/night-crew/">Walk through the night</a> or <a href="https://youtu.be/CKRPV4Kg9EE">watch the demo</a>.<br>
   <sub>Night Shift hackathon, December 2026. TypeScript, SonarQube, Omega, Gemini.</sub>
 </p>
 <br clear="left">
@@ -33,7 +41,7 @@ I also train small neural networks from scratch, enter Kaggle competitions and p
   <a href="https://github.com/ishan5608/Billbo"><img align="left" width="120" src="assets/billbo.svg" alt="Pixel octopus holding two bills"></a>
   <b><a href="https://github.com/ishan5608/Billbo">Billbo</a></b> <i>Octopus, good with paperwork.</i><br>
   Six chat agents that turn bill photos, PDFs and voice notes into a small shop's GST paperwork. They prepare it and never file it. Works on Telegram, in English, Hindi, Kannada and Hinglish. <a href="https://youtu.be/nUJALt5pQAU">Watch the demo</a>.<br>
-  <sub>Tech4Bharat, December 2026, team of three. Python, SQLite, Lyzr, Claude.</sub>
+  <sub><b>Runner-up</b>, Tech4Bharat, December 2026, team of three. Python, SQLite, Lyzr, Claude.</sub>
 </p>
 <br clear="left">
 
@@ -82,6 +90,7 @@ I also train small neural networks from scratch, enter Kaggle competitions and p
 
 - **All 765 tests passed, and two merged fixes still broke the library.** They had renamed a public parameter. The coding agent had warned about it in its notes, but no other agent read them. Night Crew now compares the public API before and after every fix.
 - **My reviewer agent was too strict.** Eight of the ten fixes it had turned down were correct. It now reads the original finding and the coder's notes, and went from 46 to 70 right answers out of 87.
+- **My first pull request reviewer missed 11 of 15 known regressions.** It wrote one small probe per suspicion. Two Ravens now adds hundreds of inputs of its own to whatever its agents try, and finds 10 of the 15.
 - **My first CNN scored 97.9% for me and 25.8% in the official checker.** I had trained EcoSort without the checker's normalization. Same model, different inputs.
 
 ## What I work with
@@ -99,8 +108,8 @@ I also train small neural networks from scratch, enter Kaggle competitions and p
     <img alt="Contribution streak" src="https://streak-stats.demolab.com?user=ishan5608&hide_border=true&background=0d1117&ring=8b5cf6&fire=22d3ee&currStreakLabel=22d3ee&sideLabels=c9d1d9&dates=8b949e&currStreakNum=ffffff&sideNums=ffffff&stroke=30363d">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=ishan5608&layout=compact&hide=jupyter%20notebook,html,css,batchfile&hide_border=true&bg_color=ffffff&title_color=0e7490&text_color=1f2328">
-    <img alt="Most used languages, notebooks left out" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ishan5608&layout=compact&hide=jupyter%20notebook,html,css,batchfile&hide_border=true&bg_color=0d1117&title_color=22d3ee&text_color=c9d1d9">
+    <source media="(prefers-color-scheme: light)" srcset="assets/languages-light.svg">
+    <img alt="Languages in my repos on 1 January 2027: TypeScript 64%, Python 35%, everything else 1%. Notebooks, HTML and CSS are left out." src="assets/languages-dark.svg">
   </picture>
 </p>
 
