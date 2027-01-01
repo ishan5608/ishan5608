@@ -46,6 +46,14 @@ I also train small neural networks from scratch, enter Kaggle competitions and p
 <br clear="left">
 
 <p>
+  <a href="https://github.com/ishan5608/liquid-glass-ui"><img align="left" width="120" src="assets/liquid-glass-ui.svg" alt="Pixel comb jelly made of glass, with bands of coloured light"></a>
+  <b><a href="https://github.com/ishan5608/liquid-glass-ui">Liquid Glass UI</a></b> <i>Comb jelly, mostly see-through.</i><br>
+  A skill that lets coding agents such as Claude Code and Codex build web pages with liquid glass controls. The glass is computed: it bends what lies behind it and gives way under a finger. It comes in <b>21 themes</b>, each light and dark.<br>
+  <sub>January 2027, open source. JavaScript, CSS, WebGL.</sub>
+</p>
+<br clear="left">
+
+<p>
   <a href="https://github.com/ishan5608/staleguard"><img align="left" width="120" src="assets/staleguard.svg" alt="Pixel pufferfish"></a>
   <b><a href="https://github.com/ishan5608/staleguard">StaleGuard</a></b> <i>Pufferfish, puffs up at old facts.</i><br>
   Takes an LLM's answer, checks every claim that can expire against the live web, and returns a freshness score, the sources and a corrected answer. Also runs as an OpenAI-compatible endpoint.<br>
@@ -109,7 +117,7 @@ I also train small neural networks from scratch, enter Kaggle competitions and p
   </picture>
   <picture>
     <source media="(prefers-color-scheme: light)" srcset="assets/languages-light.svg">
-    <img alt="Languages in my repos on 1 January 2027: TypeScript 64%, Python 35%, everything else 1%. Notebooks, HTML and CSS are left out." src="assets/languages-dark.svg">
+    <img alt="Languages in my repos on 1 January 2027: TypeScript 58%, Python 32%, JavaScript 10%. Notebooks, HTML and CSS are left out." src="assets/languages-dark.svg">
   </picture>
 </p>
 
