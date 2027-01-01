@@ -1,9 +1,9 @@
 <p align="center">
-  <a href="https://ishan5608.github.io/night-crew/"><img src="assets/night-sea.svg" width="100%" alt="Animated pixel art of the sea off NITK at night. Five owls sit on the name MORI56, beside the red and white Surathkal lighthouse, and pass a red bug along until it becomes a star, under a sky where every star is a merged pull request. Two ravens check the stars and turn two of them orange. Below the surface, a small lobster evolves into an armoured one, surrounded by the creatures that stand for the other projects."></a>
+  <a href="https://ishan5608.github.io/night-crew/"><img src="assets/night-sea.svg" width="100%" alt="Animated pixel art of the sea off NITK at night. Five owls sit on the name MORI56 and pass a red bug along until it becomes a star, under a sky where every star is a merged pull request. Two ravens check the stars and turn two of them orange. The beam of the red and white Surathkal lighthouse turns night into day, in new colours on every turn. Below the surface, a small lobster evolves into an armoured one, surrounded by the creatures that stand for the other projects."></a>
 </p>
 
 <p align="center">
-  <sub>The owls are my agents. Every star is a pull request they merged on the night of 21 December, left to right by the minute it landed.<br>The eight crosses are the ones they gave up on. The two stars that the ravens turn orange broke something. Everything in the water is a project.</sub>
+  <sub>The owls are my agents. Every star is a pull request they merged on the night of 21 December, left to right by the minute it landed.<br>The eight crosses are the ones they gave up on. The two stars that the ravens turn orange broke something. Everything in the water is a project, and so is the lighthouse.</sub>
 </p>
 
 ## Hi, I'm Ishan
@@ -46,9 +46,9 @@ I also train small neural networks from scratch, enter Kaggle competitions and p
 <br clear="left">
 
 <p>
-  <a href="https://github.com/ishan5608/liquid-glass-ui"><img align="left" width="120" src="assets/liquid-glass-ui.svg" alt="Pixel sea turtle with a glass dome for a shell and a tiny world inside"></a>
-  <b><a href="https://github.com/ishan5608/liquid-glass-ui">Liquid Glass UI</a></b> <i>World turtle, carries 21 of them.</i><br>
-  A skill that lets coding agents such as Claude Code and Codex build web pages with liquid glass controls. The glass is computed: it bends what lies behind it and gives way under a finger. It comes in <b>21 themes</b>, each light and dark.<br>
+  <a href="https://github.com/ishan5608/liquid-glass-ui"><img align="left" width="120" src="assets/liquid-glass-ui.svg" alt="Pixel lighthouse whose beam turns the night into day"></a>
+  <b><a href="https://github.com/ishan5608/liquid-glass-ui">Liquid Glass UI</a></b> <i>Lighthouse, the original light mode.</i><br>
+  A skill that lets coding agents such as Claude Code and Codex build web pages with liquid glass controls. The glass is computed: it bends what lies behind it and gives way under a finger. It comes in <b>21 themes</b>, each light and dark. The lighthouse shows a new one on every turn.<br>
   <sub>January 2027, open source. JavaScript, CSS, WebGL.</sub>
 </p>
 <br clear="left">
